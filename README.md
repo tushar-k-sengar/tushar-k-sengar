@@ -1,16 +1,67 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**tushar-k-sengar/tushar-k-sengar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="./assets/header.svg" width="100%" alt="Tushar Kumar Sengar, M.Tech in Information Technology, IIIT Allahabad" />
 
-Here are some ideas to get you started:
+<img src="./assets/focus.svg" width="90%" alt="Current focus: DSA, C++, machine learning and LLM reliability" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://github.com/tushar-k-sengar?tab=repositories">Repositories</a> &nbsp;|&nbsp;
+<a href="https://github.com/tushar-k-sengar">Follow on GitHub</a>
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## About me
+
+I'm an M.Tech student in Information Technology at the **Indian Institute of Information Technology, Allahabad**, specializing in Human–Machine Interaction and Immersive Technologies.
+
+I work where software engineering, artificial intelligence and human-centered computing meet. I like taking complex systems apart, sharpening my problem-solving, and exploring how intelligent technology can change the way people interact with digital environments.
+
+> Understand deeply. Build thoughtfully. Improve continuously.
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## What I work on
+
+| Area | Focus |
+| :--- | :--- |
+| **Software engineering** | C++, data structures, algorithms |
+| **Artificial intelligence** | Machine learning, deep learning |
+| **Human-centered technology** | HCI, immersive technologies |
+
+## Research interests
+
+- **LLM reliability:** how far large language models can be trusted.
+- **Hallucination detection:** identifying unsupported model output.
+- **Human–AI interaction:** designing how people work with intelligent systems.
+- **Immersive interfaces:** interaction beyond the flat screen.
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## Toolkit
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=cpp,c,python,pytorch,git,github,vscode&theme=dark" alt="C++, C, Python, PyTorch, Git, GitHub, VS Code" />
+
+<sub>Currently exploring Python and PyTorch</sub>
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## GitHub activity
+
+<div align="center">
+
+<img width="90%" src="https://gitshine.com/card/tushar-k-sengar?theme=tokyonight" alt="GitHub statistics" />
+
+<img width="90%" src="https://gitshine.com/graph?username=tushar-k-sengar&theme=tokyo-night&area=true&hide_border=true&custom_title=Contribution%20Timeline" alt="Contribution timeline" />
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## Let's connect
+
+I'm interested in technology, research and building meaningful things. The best way to follow my work is right here on [GitHub](https://github.com/tushar-k-sengar).
