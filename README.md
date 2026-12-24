@@ -61,8 +61,8 @@ I work where software engineering, artificial intelligence and human-centered co
 <div align="center">
   <h3>🐍 My contributions, being eaten</h3>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-contribution-grid-snake-dark.svg" />
-    <img alt="Snake animation of my GitHub contributions" src="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-contribution-grid-snake.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tushar-k-sengar/tushar-k-sengar/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="Snake animation of my GitHub contributions" src="https://raw.githubusercontent.com/tushar-k-sengar/tushar-k-sengar/output/github-contribution-grid-snake.svg" width="100%" />
   </picture>
 </div>
 
