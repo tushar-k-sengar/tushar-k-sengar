@@ -58,6 +58,14 @@ I work where software engineering, artificial intelligence and human-centered co
 
 <img width="90%" src="https://gitshine.com/graph?username=tushar-k-sengar&theme=tokyo-night&area=true&hide_border=true&custom_title=Contribution%20Timeline" alt="Contribution timeline" />
 
+<div align="center">
+  <h3>🐍 My contributions, being eaten</h3>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="Snake animation of my GitHub contributions" src="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</div>
+
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
